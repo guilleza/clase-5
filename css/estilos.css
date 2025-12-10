@@ -1,0 +1,17 @@
+h1{color: brown; background-color: black; size: 13px;} 
+
+h2{color: blueviolet; background-color: brown; size: 13px;} 
+
+.titulo{color: chartreuse;background-color: aqua;}
+.titulo-especial{color: beige; background-color: black;} 
+.pilodra{
+    border-radius: 15px;
+    padding-top: 2px;
+    padding-right: 6xp;
+    padding-bottom: 2px;
+    padding-left: 6px;
+    color: black
+    } 
+    .pildora-violeta{background-color: aqua;}
+    .pildora-gris{background-color: red;
+    }
